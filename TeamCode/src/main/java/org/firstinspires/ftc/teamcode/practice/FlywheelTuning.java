@@ -103,14 +103,6 @@ public class FlywheelTuning extends OpMode {
                 shooting.startFeeder();
             }
         }
-        //Reverses and Stops the Feeder
-        if (gamepad1.rightBumperWasReleased()) {
-            if (shooting.feederRunning) {
-                shooting.stopFeeder();
-            } else {
-                shooting.feederReverse();
-            }
-        }
 
         //Sets PIDF Constants
         PIDFCoefficients pidfCoefficientsFlywheel = new PIDFCoefficients(shooting.flywheelP, 0, 0, shooting.flywheelF);

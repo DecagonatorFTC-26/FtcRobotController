@@ -86,13 +86,6 @@ public class TeleOpChanges extends OpMode {
                 shooting.startFeeder();
             }
         }
-        else if (gamepad1.dpadDownWasReleased()) {
-            if (shooting.feederRunning){
-                shooting.stopFeeder();
-            } else {
-                shooting.feederReverse();
-            }
-        }
 
         //Pollen Pusher
         if (gamepad2.squareWasReleased()) {

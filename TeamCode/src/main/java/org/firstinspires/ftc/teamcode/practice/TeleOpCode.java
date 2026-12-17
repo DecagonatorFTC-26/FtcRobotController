@@ -93,9 +93,6 @@ public class TeleOpCode extends OpMode {
         else if (gamepad1.dpad_down && !gamepad1DPadDown) {
             if (shooting.feederRunning){
                 shooting.stopFeeder();
-            } else {
-                shooting.feederReverse();
-            }
         }
 
         //Pollen Pusher
@@ -114,4 +111,5 @@ public class TeleOpCode extends OpMode {
         gamepad1DPadDown = gamepad1.dpad_down;
         gamepad2Square = gamepad2.square;
     }
+  }
 }
