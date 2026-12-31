@@ -242,7 +242,7 @@ public class ShootingConfig {
                 // Continue feeding until timer expires
                 if (feederTimer.seconds() >= feederTimeSec) {
 
-                    feederServo.setPosition(0);
+                    feederServo.setPosition(    0);
                     feederRunning = false;
 
                     shootingState = ShootingState.FINISHED;
